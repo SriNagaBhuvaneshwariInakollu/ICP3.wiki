@@ -1,0 +1,8 @@
+![](https://github.com/SriNagaBhuvaneshwariInakollu/ICP3/blob/master/Screenshot%20(1).png)
+Here we created a class Employee. We initialized two variables; to find the number of employees and the average salary of all the employees. Next, we created a constructor to initialize the employee details such as name, family, salary, department; and a function to find the average salary. Then, we create a Fulltime Employeeclass which is a derived class from the base class Employee such that it inherits the properties of Employee class. Then, we created the instances of Fulltime Employee class and Employee class and called their member functions to print all the employee details, total number of the employees and the average salary of all the employees.
+
+![](https://github.com/SriNagaBhuvaneshwariInakollu/ICP3/blob/master/Screenshot%20(2).png)
+Here we did web scraping where we wrote a program to parse a Wiki page "instructions:https://en.wikipedia.org/wiki/Deep_learning". We, wrote code to print out the title of the page and find all the links in the page (‘a’ tag). Also, in our code, we iterated over each tag and then returned the link using attribute "href" using get.
+
+![](https://github.com/SriNagaBhuvaneshwariInakollu/ICP3/blob/master/Screenshot%20(3).png)
+Here, we used NumPy. By using NumPy we created a random vector of size 15 having only Integers in the range 1-20 by using the random function. Then, we reshaped the array to 3 by 5. Then, we replaced the maximum number(max) in each row by 0 using np.where, reshape. 
